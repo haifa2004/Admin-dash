@@ -1,0 +1,49 @@
+
+.demo-app {
+  display: flex;
+  height: 80vh; /* Full viewport height */
+}
+
+.demo-app-sidebar {
+  width: 300px; /* Adjust as needed */
+  height: 100%;
+  overflow-y: auto;
+}
+
+.demo-app-sidebar-section {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+  box-sizing: border-box;
+}
+
+.demo-app-main {
+  flex-grow: 1;
+  height: 100%;
+  overflow-y: auto;
+  padding: 16px;
+  box-sizing: border-box;
+}
+
+.demo-app-sidebar {
+  width: 300px; /* Adjust as needed */
+  height: 100%;
+  overflow-y: auto;
+}
+
+.demo-app-sidebar-section {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+  box-sizing: border-box;
+}
+
+.demo-app-main {
+  flex-grow: 1;
+  height: 100%;
+  overflow-y: auto;
+  padding: 16px;
+  box-sizing: border-box;
+}
